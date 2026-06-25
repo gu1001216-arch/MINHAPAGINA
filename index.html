@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Usucapião Extrajudicial — Conteúdo Informativo | Gustavo Paris Vaccari · OAB/SC</title>
+<title>Usucapião Extrajudicial, Conteúdo Informativo | Gustavo Paris Vaccari · OAB/SC</title>
 <meta name="description" content="Conteúdo informativo sobre usucapião extrajudicial: quando um imóvel ocupado há anos, sem escritura ou matrícula, pode ser regularizado pela via do cartório. Direito Imobiliário · Palhoça/SC.">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0f1c2e">
+<link rel="preload" as="image" href="images/imovel-hero.jpg" fetchpriority="high">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Usucapião Extrajudicial — Conteúdo Informativo">
+<meta property="og:title" content="Usucapião Extrajudicial, Conteúdo Informativo">
 <meta property="og:description" content="Entenda, de forma informativa, como um imóvel ocupado há anos pode ser regularizado pela via do cartório.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f1c2e'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' font-weight='700' fill='%239a7b46' text-anchor='middle'%3EGV%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,7 +48,8 @@
   a{color:inherit}
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
   .narrow{max-width:780px}
-  h1,h2,h3,h4{font-family:var(--display);color:var(--ink);font-weight:600;line-height:1.1;letter-spacing:-.02em}
+  h1,h2,h3,h4{font-family:var(--display);color:var(--ink);font-weight:600;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+  p,li{text-wrap:pretty}
 
   /* motion */
   .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -71,36 +73,30 @@
   .wa-mini svg{width:17px;height:17px;fill:#fff}
   .wa-mini:hover{background:var(--wa-d);transform:translateY(-1px);box-shadow:0 8px 20px -8px rgba(15,123,75,.6)}
 
-  /* ===== HERO ===== */
-  .hero{position:relative;overflow:hidden;background:var(--paper)}
-  .hero-grid{max-width:var(--maxw);margin:0 auto;padding:clamp(40px,6vw,76px) 28px clamp(48px,6vw,84px);display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(36px,5vw,60px);align-items:start}
-  .kicker{display:inline-flex;align-items:center;gap:11px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:22px}
-  .kicker::before{content:"";width:26px;height:1.5px;background:var(--accent)}
-  .hero h1{font-size:clamp(33px,4.6vw,55px);line-height:1.04;letter-spacing:-.025em;color:var(--ink);margin-bottom:22px;max-width:16ch}
-  .hero h1 em{font-style:normal;color:var(--accent)}
-  .hero .lede{font-size:clamp(17px,1.5vw,19.5px);line-height:1.62;color:var(--body);max-width:54ch;margin-bottom:30px}
-  .trust{display:flex;flex-wrap:wrap;gap:10px 9px;margin-bottom:32px}
-  .trust span{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:var(--ink-2);background:var(--tint);border:1px solid var(--line);padding:7px 14px;border-radius:30px}
-  .trust span svg{width:14px;height:14px;stroke:var(--accent);fill:none;stroke-width:2}
+  /* ===== HERO (foto full-bleed) ===== */
+  .hero{position:relative;overflow:hidden;background:#101f39;min-height:clamp(540px,78vh,680px);display:flex;align-items:center}
+  .hero-img{position:absolute;top:0;bottom:0;right:0;width:clamp(480px,54%,620px);background:url(images/imovel-hero.jpg) no-repeat;background-size:136%;background-position:56% 62%;z-index:1;filter:saturate(.84) contrast(1.02) brightness(.97);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%,#000 100%);mask-image:linear-gradient(90deg,transparent 0,#000 34%,#000 100%)}
+  .hero-scrim{position:absolute;inset:0;z-index:2;background:linear-gradient(96deg,rgba(13,24,43,.97) 0%,rgba(13,24,43,.92) 33%,rgba(13,24,43,.7) 49%,rgba(13,24,43,.34) 63%,rgba(13,24,43,.18) 82%,rgba(13,24,43,.16) 100%)}
+  .hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(52% 72% at 13% 24%,rgba(154,123,70,.18),transparent 60%)}
+  .hero-inner{position:relative;z-index:3;max-width:var(--maxw);margin:0 auto;width:100%;padding:clamp(44px,7vw,78px) 28px}
+  .hero-text{max-width:558px}
+  .kicker{display:inline-flex;align-items:center;gap:11px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);margin-bottom:22px}
+  .kicker::before{content:"";width:26px;height:1.5px;background:var(--accent-2)}
+  .hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.05;letter-spacing:-.025em;color:#fff;margin-bottom:22px;max-width:17ch;text-shadow:0 2px 26px rgba(0,0,0,.28)}
+  .hero h1 em{font-style:normal;color:var(--accent-2)}
+  .hero .lede{font-size:clamp(16.5px,1.5vw,19px);line-height:1.62;color:#c8d3e2;max-width:50ch;margin-bottom:26px}
+  .plain{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:15px 17px;margin-bottom:28px;max-width:50ch;backdrop-filter:blur(4px)}
+  .plain svg{width:21px;height:21px;stroke:#3ddc8a;fill:none;stroke-width:2;flex-shrink:0;margin-top:2px}
+  .plain p{font-size:15px;color:#dbe3ee;line-height:1.55;margin:0}
+  .plain b{color:#fff;font-weight:600}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 9px;margin-bottom:30px}
+  .trust span{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:500;color:#e7ecf3;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);padding:7px 14px;border-radius:30px;backdrop-filter:blur(4px)}
+  .trust span svg{width:14px;height:14px;stroke:var(--accent-2);fill:none;stroke-width:2}
   .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
-  .wa-btn{display:inline-flex;align-items:center;gap:12px;background:var(--wa);color:#fff;text-decoration:none;font-family:var(--display);font-weight:600;font-size:17px;padding:16px 28px;border-radius:10px;transition:background .22s,transform .22s,box-shadow .22s;box-shadow:0 14px 30px -14px rgba(15,123,75,.55)}
+  .wa-btn{display:inline-flex;align-items:center;gap:12px;background:var(--wa);color:#fff;text-decoration:none;font-family:var(--display);font-weight:600;font-size:17px;padding:16px 28px;border-radius:10px;transition:background .22s,transform .22s,box-shadow .22s;box-shadow:0 16px 34px -14px rgba(15,123,75,.7)}
   .wa-btn svg{width:21px;height:21px;fill:#fff}
-  .wa-btn:hover{background:var(--wa-d);transform:translateY(-2px);box-shadow:0 20px 38px -14px rgba(15,123,75,.6)}
-  .cta-note{font-size:13px;color:var(--muted);font-style:italic;max-width:26ch;line-height:1.5}
-  .plain{display:flex;gap:12px;align-items:flex-start;background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:15px 17px;margin-bottom:30px;max-width:54ch}
-  .plain svg{width:21px;height:21px;stroke:var(--wa);fill:none;stroke-width:2;flex-shrink:0;margin-top:2px}
-  .plain p{font-size:15px;color:var(--ink-2);line-height:1.55;margin:0}
-  .plain b{color:var(--ink);font-weight:600}
-
-  /* hero photo */
-  .hero-photo{position:relative}
-  .hero-photo .frame{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(15,28,46,.4),0 12px 28px -18px rgba(15,28,46,.2)}
-  .hero-photo img{width:100%;height:auto;display:block;aspect-ratio:4/4.75;object-fit:cover;object-position:center 32%}
-  .photo-cap{position:absolute;left:14px;bottom:14px;right:14px;display:flex;align-items:center;gap:10px;background:rgba(15,28,46,.82);backdrop-filter:blur(6px);color:#fff;border-radius:10px;padding:11px 14px}
-  .photo-cap .pc-ic{width:34px;height:34px;border-radius:8px;background:rgba(181,149,89,.18);border:1px solid rgba(181,149,89,.45);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:var(--display);font-weight:700;font-size:13px;color:var(--accent-2)}
-  .photo-cap .pc-t{font-size:13px;line-height:1.3}
-  .photo-cap .pc-t b{font-family:var(--display);font-weight:600;font-size:13.5px;display:block;color:#fff}
-  .photo-cap .pc-t span{color:#aeb9c9;font-size:11.5px;letter-spacing:.04em}
+  .wa-btn:hover{background:var(--wa-d);transform:translateY(-2px);box-shadow:0 22px 40px -14px rgba(15,123,75,.75)}
+  .cta-note{font-size:13px;color:#94a2b6;font-style:italic;max-width:24ch;line-height:1.5}
 
   /* ===== SECTION SCAFFOLD ===== */
   section.block{padding:clamp(60px,8vw,104px) 0}
@@ -227,15 +223,17 @@
 
   /* ===== RESPONSIVE ===== */
   @media(max-width:920px){
-    .hero-grid{grid-template-columns:1fr;gap:36px}
-    .hero-photo img{aspect-ratio:5/4;object-position:center 34%}
-    .case-grid{grid-template-columns:1fr 1fr}    .compare,.steps{grid-template-columns:1fr}
+    .case-grid{grid-template-columns:1fr 1fr}
+    .compare,.steps{grid-template-columns:1fr}
     .adv{grid-template-columns:1fr;gap:30px}
     .adv-photo{max-width:300px}
     .foot-contact{text-align:left}
-    .hero-photo{max-width:470px;margin:0 auto;width:100%;display:block}
-    .hero-photo .frame{display:block;min-height:0}
-    .hero-photo img{aspect-ratio:5/4;height:auto;object-position:center 34%}
+    .hero{display:block;min-height:0}
+    .hero-img{position:relative;right:auto;bottom:auto;top:auto;width:100%;height:auto;aspect-ratio:4/4.5;background-size:cover;background-position:center 44%;-webkit-mask-image:none;mask-image:none}
+    .hero-scrim{display:none}
+    .hero::after{display:none}
+    .hero-inner{padding:28px 24px 8px}
+    .hero-text{max-width:none}
   }
   @media(max-width:760px){
     .tb-grid{grid-template-columns:1fr 1fr}
@@ -245,12 +243,29 @@
   @media(max-width:600px){
     body{font-size:16.5px}
     .wrap{padding:0 20px}
+    section.block{padding:52px 0}
+    h2{font-size:26.5px;margin-bottom:16px}
+    .sec-intro{font-size:16px}
+    .lead-para{font-size:18px}
+    .case{padding:24px 22px}
+    .case h4{font-size:18px}
+    .compare>div{padding:24px 22px}
+    .step{padding:22px 20px;gap:16px}
+    .reqs li{padding-left:46px}
+    .reqs b{font-size:17.5px}
+    summary{font-size:17px}
+    details .ans{font-size:15.5px}
+    .final h2{font-size:27px}
     .tb-grid{grid-template-columns:1fr}
     .tb{padding:15px 0;border-top:1px solid var(--line-d)}
     .tb:first-child{padding-left:0;border-top:none}
-    .hero-grid{padding:30px 20px 40px}
+    .hero-inner{padding:24px 20px 6px}
     .bar-right .oab-pill{display:none}
-    .wa-mini{padding:9px 14px;font-size:13.5px}
+    .wa-mini{padding:11px 13px;font-size:13.5px}
+    .wa-mini span{display:none}
+    .brand .nm small{display:none}
+    .brand .nm{font-size:15.5px;line-height:1.2}
+    .brand .crest{width:38px;height:38px}
     .case-grid{grid-template-columns:1fr}
     .cta-row{flex-direction:column;align-items:stretch}
     .wa-btn{justify-content:center;width:100%;font-size:16px}
@@ -288,11 +303,13 @@
 
 <!-- ===== HERO ===== -->
 <section class="hero" id="topo">
-  <div class="hero-grid">
+  <div class="hero-img" role="img" aria-label="Advogado de Direito Imobiliário na sede da OAB Subseção Palhoça/SC"></div>
+  <div class="hero-scrim"></div>
+  <div class="hero-inner">
     <div class="hero-text">
       <div class="kicker">Direito Imobiliário · Usucapião extrajudicial</div>
       <h1>O imóvel onde você mora há anos pode passar para o <em>seu nome</em></h1>
-      <p class="lede">Muita gente vive há anos em uma casa ou terreno, paga contas e impostos, mas não tem escritura nem matrícula no próprio nome. A <strong>usucapião extrajudicial</strong> é o procedimento, feito em cartório, que pode regularizar essa propriedade em diversos casos — sem processo judicial.</p>
+      <p class="lede">Muita gente vive há anos em uma casa ou terreno, paga contas e impostos, mas não tem escritura nem matrícula no próprio nome. A <strong>usucapião extrajudicial</strong> é o procedimento, feito em cartório, que pode regularizar essa propriedade em diversos casos, sem processo judicial.</p>
       <div class="plain">
         <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
         <p>Em palavras simples: é o caminho previsto em lei para quem ocupa um imóvel há muito tempo passar a ser o <b>dono oficial</b>, com a documentação no próprio nome.</p>
@@ -308,11 +325,6 @@
           Tirar uma dúvida pelo WhatsApp
         </a>
         <p class="cta-note">Canal para esclarecimentos. Cada situação é analisada individualmente.</p>
-      </div>
-    </div>
-    <div class="hero-photo">
-      <div class="frame">
-        <img src="images/imovel-hero.jpg" width="760" height="874" alt="Advogado de Direito Imobiliário na sede da OAB Subseção Palhoça/SC">
       </div>
     </div>
   </div>
@@ -335,7 +347,7 @@
   <div class="wrap reveal">
     <div class="label">É o seu caso?</div>
     <h2>Veja se a sua situação se <em>encaixa</em></h2>
-    <p class="sec-intro">A usucapião aparece em situações do dia a dia mais comuns do que se imagina. Se você se reconhece em algum destes exemplos, vale entender melhor o assunto — lembrando que cada caso depende de análise individual:</p>
+    <p class="sec-intro">A usucapião aparece em situações do dia a dia mais comuns do que se imagina. Se você se reconhece em algum destes exemplos, vale entender melhor o assunto, lembrando que cada caso depende de análise individual:</p>
     <div class="case-grid">
       <div class="case">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg></div>
@@ -379,7 +391,7 @@
     <h2>O que é a usucapião <em>extrajudicial</em></h2>
     <p class="lead-para">A usucapião é a forma de adquirir a propriedade de um imóvel pela <strong>posse prolongada</strong>, exercida de maneira mansa, pacífica e ininterrupta pelo tempo previsto em lei.</p>
     <p style="margin-top:22px">Desde o Código de Processo Civil de 2015 (art. 1.071), esse reconhecimento pode ser feito <strong>diretamente no Cartório de Registro de Imóveis</strong>, sem a necessidade de um processo judicial, desde que não haja litígio entre as partes envolvidas.</p>
-    <p>Na prática, isso significa que diversas situações comuns — um terreno ocupado há décadas, uma casa adquirida por contrato particular, um imóvel sem escritura definitiva — podem, a depender do caso, ser regularizadas pela via administrativa, com a atuação de um tabelião e a presença de advogado, exigida por lei no procedimento.</p>
+    <p>Na prática, isso significa que diversas situações comuns, um terreno ocupado há décadas, uma casa adquirida por contrato particular, um imóvel sem escritura definitiva, podem, a depender do caso, ser regularizadas pela via administrativa, com a atuação de um tabelião e a presença de advogado, exigida por lei no procedimento.</p>
   </div>
 </section>
 
@@ -387,11 +399,11 @@
 <section class="block cases">
   <div class="wrap reveal">
     <div class="label">Condições gerais</div>
-    <h2>Requisitos comumente <em>analisados</em></h2>
-    <p class="sec-intro">Os requisitos variam conforme a modalidade de usucapião — ordinária, extraordinária, especial urbana ou rural, familiar, entre outras. De forma geral, costumam ser observados os seguintes elementos:</p>
+    <h2>O que costuma ser <em>exigido</em></h2>
+    <p class="sec-intro">Os requisitos variam conforme a modalidade de usucapião, ordinária, extraordinária, especial urbana ou rural, familiar, entre outras. De forma geral, costumam ser observados os seguintes elementos:</p>
     <ol class="reqs">
       <li><b>Posse com ânimo de dono</b><em>Ocupar o imóvel como se proprietário fosse, e não na condição de locatário ou mero detentor.</em></li>
-      <li><b>Tempo de posse exigido em lei</b><em>O prazo varia conforme a modalidade — podendo ir de poucos anos a mais de uma década.</em></li>
+      <li><b>Tempo de posse exigido em lei</b><em>O prazo varia conforme a modalidade, podendo ir de poucos anos a mais de uma década.</em></li>
       <li><b>Posse mansa e pacífica</b><em>Exercida sem oposição de terceiros ou do antigo proprietário ao longo do período.</em></li>
       <li><b>Continuidade da posse</b><em>Posse ininterrupta, admitindo-se, em certos casos, a soma do tempo de posse de antecessores.</em></li>
       <li><b>Ausência de litígio</b><em>A via extrajudicial pressupõe consenso. Havendo conflito, o caminho adequado pode ser o judicial.</em></li>
@@ -437,7 +449,7 @@
     <h2>As etapas do procedimento <em>em cartório</em></h2>
     <div class="steps">
       <div class="step"><div class="n">01</div><div><h4>Ata notarial</h4><p>O tabelião de notas atesta o tempo e as características da posse, com base em provas e declarações apresentadas.</p></div></div>
-      <div class="step"><div class="n">02</div><div><h4>Planta e memorial descritivo</h4><p>Elaborados por profissional habilitado e, em regra, assinados pelos confrontantes — os proprietários vizinhos.</p></div></div>
+      <div class="step"><div class="n">02</div><div><h4>Planta e memorial descritivo</h4><p>Elaborados por profissional habilitado e, em regra, assinados pelos confrontantes, os proprietários vizinhos.</p></div></div>
       <div class="step"><div class="n">03</div><div><h4>Reunião de documentos</h4><p>Certidões, comprovantes da posse, documentos pessoais e demais peças exigidas pela legislação.</p></div></div>
       <div class="step"><div class="n">04</div><div><h4>Protocolo no Registro de Imóveis</h4><p>O requerimento, instruído com o auxílio do advogado, é apresentado ao cartório competente.</p></div></div>
       <div class="step"><div class="n">05</div><div><h4>Notificações e editais</h4><p>Para que eventuais interessados possam se manifestar dentro do prazo legal estabelecido.</p></div></div>
@@ -458,12 +470,12 @@
         <h2>Gustavo Paris Vaccari</h2>
         <div class="role">Advogado · Direito Imobiliário</div>
         <div class="prose">
-          <p>Advogado inscrito na Ordem dos Advogados do Brasil, com atuação voltada ao <strong>Direito Imobiliário</strong> e a questões de regularização de imóveis, incluindo o procedimento de usucapião. Este material possui finalidade exclusivamente informativa, em conformidade com as normas que regem a advocacia.</p>
+          <p>Advogado inscrito na Ordem dos Advogados do Brasil, com atuação dedicada ao <strong>Direito Imobiliário</strong> e à regularização de imóveis, incluindo o procedimento de usucapião extrajudicial. O acompanhamento é feito com orientação clara em cada etapa, sempre a partir da análise individual de cada caso. Este conteúdo tem finalidade exclusivamente informativa, em conformidade com as normas que regem a advocacia.</p>
         </div>
         <div class="adv-meta">
           <div class="row"><div class="k">Inscrição</div><div class="v">OAB/SC nº 78.771</div></div>
           <div class="row"><div class="k">Atuação</div><div class="v">Direito Imobiliário · Regularização Fundiária · Usucapião</div></div>
-          <div class="row"><div class="k">Atendimento</div><div class="v">Rua Milão, 141 — Pagani, Palhoça/SC</div></div>
+          <div class="row"><div class="k">Atendimento</div><div class="v">Rua Milão, 141, Pagani, Palhoça/SC</div></div>
         </div>
       </div>
     </div>
@@ -489,8 +501,8 @@
 <section class="final">
   <div class="wrap reveal">
     <div class="label">Esclarecimentos</div>
-    <h2>Restou alguma <em>dúvida</em> sobre o tema?</h2>
-    <p>Dúvidas sobre o assunto podem ser encaminhadas pelo WhatsApp. As informações desta página são de natureza geral e não substituem a análise individualizada de cada situação.</p>
+    <h2>Ficou com alguma <em>dúvida</em> sobre o seu caso?</h2>
+    <p>Você pode encaminhar suas dúvidas sobre o tema pelo WhatsApp. As informações desta página são de natureza geral e não substituem a análise individualizada de cada caso.</p>
     <a class="wa-btn" href="https://wa.me/5548998398989?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20usucapi%C3%A3o%20extrajudicial." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.034zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
       Encaminhar dúvida pelo WhatsApp
@@ -508,7 +520,7 @@
       </div>
       <div class="foot-contact">
         Direito Imobiliário · Usucapião<br>
-        Rua Milão, 141 — Pagani, Palhoça/SC<br>
+        Rua Milão, 141, Pagani, Palhoça/SC<br>
         <a href="https://wa.me/5548998398989" target="_blank" rel="noopener">WhatsApp para esclarecimentos</a>
       </div>
     </div>
